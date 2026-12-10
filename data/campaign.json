@@ -1,0 +1,1056 @@
+{
+  "campaign": {
+    "name": "War for Armageddon",
+    "planet": "Armageddon",
+    "subtitle": "The hive world burns. Every battle decides who holds it.",
+    "updated": "2026-12-10T12:00:00.000Z"
+  },
+  "factions": [
+    {
+      "id": "imperium",
+      "name": "Imperium",
+      "color": "#bc9f58"
+    },
+    {
+      "id": "orks",
+      "name": "Orks",
+      "color": "#5b8240"
+    },
+    {
+      "id": "chaos",
+      "name": "Chaos",
+      "color": "#963a35"
+    },
+    {
+      "id": "necrons",
+      "name": "Necrons",
+      "color": "#3f9a8c"
+    },
+    {
+      "id": "tyranids",
+      "name": "Tyranids",
+      "color": "#7d5e98"
+    },
+    {
+      "id": "tau",
+      "name": "T'au",
+      "color": "#b8733f"
+    },
+    {
+      "id": "aeldari",
+      "name": "Aeldari",
+      "color": "#5d84a8"
+    }
+  ],
+  "world": {
+    "view": [
+      -4,
+      -6
+    ],
+    "labels": [
+      {
+        "text": "The Boiling Sea",
+        "lon": 0,
+        "lat": 44
+      },
+      {
+        "text": "The Boiling Sea",
+        "lon": -120,
+        "lat": 45
+      },
+      {
+        "text": "The Boiling Sea",
+        "lon": 120,
+        "lat": 44
+      },
+      {
+        "text": "The Tempest Ocean",
+        "lon": -10,
+        "lat": -37
+      },
+      {
+        "text": "The Tempest Ocean",
+        "lon": -120,
+        "lat": -38
+      },
+      {
+        "text": "The Tempest Ocean",
+        "lon": 140,
+        "lat": -38
+      },
+      {
+        "text": "The Sundering Deep",
+        "lon": 176,
+        "lat": 4
+      }
+    ],
+    "markers": [
+      {
+        "name": "Hive Tempestora",
+        "lon": -30.49,
+        "lat": 26
+      },
+      {
+        "name": "Hive Volcanus",
+        "lon": -43.73,
+        "lat": 8
+      },
+      {
+        "name": "Hive Infernus",
+        "lon": 6.13,
+        "lat": 2
+      },
+      {
+        "name": "Hive Hades",
+        "lon": 23.26,
+        "lat": 19
+      },
+      {
+        "name": "Hive Acheron",
+        "lon": 41.18,
+        "lat": 14
+      },
+      {
+        "name": "Hive Tartarus",
+        "lon": 39.62,
+        "lat": -7
+      },
+      {
+        "name": "Hive Helsreach",
+        "lon": 20.15,
+        "lat": -11
+      },
+      {
+        "name": "Hive Death Mire",
+        "lon": -88.13,
+        "lat": 6
+      },
+      {
+        "name": "Hive Gorgon",
+        "lon": 86.36,
+        "lat": 2
+      }
+    ],
+    "features": [
+      {
+        "kind": "biome",
+        "terrain": "jungle",
+        "shape": {
+          "points": [
+            [
+              -14.13,
+              21
+            ],
+            [
+              -7.12,
+              23
+            ],
+            [
+              -0.11,
+              18
+            ],
+            [
+              3.01,
+              8
+            ],
+            [
+              4.57,
+              -5
+            ],
+            [
+              1.45,
+              -17
+            ],
+            [
+              -5.56,
+              -19
+            ],
+            [
+              -11.01,
+              -11
+            ],
+            [
+              -14.13,
+              3
+            ]
+          ],
+          "rough": 0.5
+        }
+      },
+      {
+        "kind": "biome",
+        "terrain": "jungle",
+        "shape": {
+          "points": [
+            [
+              67.67,
+              14
+            ],
+            [
+              77.01,
+              18
+            ],
+            [
+              84.8,
+              10
+            ],
+            [
+              81.69,
+              -6
+            ],
+            [
+              72.34,
+              -8
+            ],
+            [
+              66.11,
+              2
+            ]
+          ],
+          "rough": 0.5
+        }
+      },
+      {
+        "kind": "biome",
+        "terrain": "arid",
+        "shape": {
+          "points": [
+            [
+              -38.28,
+              22
+            ],
+            [
+              -28.93,
+              30
+            ],
+            [
+              -22.7,
+              26
+            ],
+            [
+              -25.81,
+              16
+            ],
+            [
+              -35.16,
+              14
+            ]
+          ],
+          "rough": 0.5
+        }
+      },
+      {
+        "kind": "biome",
+        "terrain": "arid",
+        "shape": {
+          "points": [
+            [
+              -94.36,
+              16
+            ],
+            [
+              -81.9,
+              22
+            ],
+            [
+              -72.55,
+              14
+            ],
+            [
+              -78.78,
+              2
+            ],
+            [
+              -91.25,
+              4
+            ]
+          ],
+          "rough": 0.5
+        }
+      },
+      {
+        "kind": "biome",
+        "terrain": "ice",
+        "shape": {
+          "lon": 0,
+          "lat": 88.5,
+          "size": 6,
+          "stretch": 1.1,
+          "rotation": 0,
+          "seed": 41
+        }
+      },
+      {
+        "kind": "island",
+        "terrain": "temperate",
+        "shape": {
+          "lon": 150,
+          "lat": 8,
+          "size": 3,
+          "stretch": 1.4,
+          "rotation": 21,
+          "seed": 3
+        }
+      },
+      {
+        "kind": "island",
+        "terrain": "temperate",
+        "shape": {
+          "lon": 168,
+          "lat": -12,
+          "size": 2.4,
+          "stretch": 1.4,
+          "rotation": 26,
+          "seed": 8
+        }
+      },
+      {
+        "kind": "island",
+        "terrain": "temperate",
+        "shape": {
+          "lon": -160,
+          "lat": 14,
+          "size": 2.8,
+          "stretch": 1.4,
+          "rotation": -6,
+          "seed": 12
+        }
+      },
+      {
+        "kind": "island",
+        "terrain": "temperate",
+        "shape": {
+          "lon": -150,
+          "lat": -8,
+          "size": 1.8,
+          "stretch": 1.4,
+          "rotation": -1,
+          "seed": 17
+        }
+      },
+      {
+        "kind": "island",
+        "terrain": "temperate",
+        "shape": {
+          "lon": -175,
+          "lat": -2,
+          "size": 2.2,
+          "stretch": 1.4,
+          "rotation": 73,
+          "seed": 19
+        }
+      },
+      {
+        "kind": "island",
+        "terrain": "arid",
+        "shape": {
+          "lon": 18,
+          "lat": 47,
+          "size": 2.2,
+          "stretch": 1.4,
+          "rotation": -33,
+          "seed": 21
+        }
+      },
+      {
+        "kind": "island",
+        "terrain": "arid",
+        "shape": {
+          "lon": -80,
+          "lat": 48,
+          "size": 1.8,
+          "stretch": 1.4,
+          "rotation": -65,
+          "seed": 25
+        }
+      },
+      {
+        "kind": "island",
+        "terrain": "arid",
+        "shape": {
+          "lon": 100,
+          "lat": 46,
+          "size": 2.4,
+          "stretch": 1.4,
+          "rotation": 9,
+          "seed": 27
+        }
+      },
+      {
+        "kind": "island",
+        "terrain": "ice",
+        "shape": {
+          "lon": -70,
+          "lat": -46,
+          "size": 2.4,
+          "stretch": 1.4,
+          "rotation": -23,
+          "seed": 31
+        }
+      },
+      {
+        "kind": "island",
+        "terrain": "ice",
+        "shape": {
+          "lon": -20,
+          "lat": -44,
+          "size": 1.8,
+          "stretch": 1.4,
+          "rotation": 88,
+          "seed": 34
+        }
+      },
+      {
+        "kind": "island",
+        "terrain": "ice",
+        "shape": {
+          "lon": 130,
+          "lat": -47,
+          "size": 2.2,
+          "stretch": 1.4,
+          "rotation": -18,
+          "seed": 36
+        }
+      },
+      {
+        "kind": "island",
+        "terrain": "ice",
+        "shape": {
+          "lon": 60,
+          "lat": -45,
+          "size": 1.6,
+          "stretch": 1.4,
+          "rotation": 56,
+          "seed": 38
+        }
+      }
+    ]
+  },
+  "continents": [
+    {
+      "id": "c1",
+      "name": "Armageddon Prime",
+      "terrain": "temperate",
+      "description": "The western half of the main continent. Hive cities and endless manufactoria: the industrial heart of the Imperium on Armageddon.",
+      "shape": {
+        "points": [
+          [
+            -6.26,
+            21.4
+          ],
+          [
+            -12.57,
+            24
+          ],
+          [
+            -20.36,
+            23
+          ],
+          [
+            -26.59,
+            30
+          ],
+          [
+            -33.6,
+            33
+          ],
+          [
+            -41.39,
+            27
+          ],
+          [
+            -49.18,
+            31
+          ],
+          [
+            -56.97,
+            25
+          ],
+          [
+            -66.32,
+            29
+          ],
+          [
+            -75.67,
+            22
+          ],
+          [
+            -85.01,
+            27
+          ],
+          [
+            -92.8,
+            20
+          ],
+          [
+            -100.59,
+            17
+          ],
+          [
+            -107.61,
+            10
+          ],
+          [
+            -111.5,
+            2
+          ],
+          [
+            -108.38,
+            -6
+          ],
+          [
+            -100.59,
+            -10
+          ],
+          [
+            -92.8,
+            -7
+          ],
+          [
+            -83.46,
+            -15
+          ],
+          [
+            -74.11,
+            -10
+          ],
+          [
+            -64.76,
+            -17
+          ],
+          [
+            -55.41,
+            -12
+          ],
+          [
+            -46.84,
+            -7
+          ],
+          [
+            -36.72,
+            -11.6
+          ],
+          [
+            -26.59,
+            -9.4
+          ],
+          [
+            -18.02,
+            -13.8
+          ],
+          [
+            -9.45,
+            -18
+          ],
+          [
+            -1.12,
+            -19
+          ],
+          [
+            -4.55,
+            1.6
+          ]
+        ],
+        "rough": 0.62,
+        "label": [
+          [
+            -32.04,
+            0
+          ],
+          [
+            -78.78,
+            4
+          ]
+        ]
+      },
+      "presence": {
+        "imperium": 60,
+        "orks": 20,
+        "chaos": 10,
+        "necrons": 10
+      }
+    },
+    {
+      "id": "c2",
+      "name": "Armageddon Secundus",
+      "terrain": "temperate",
+      "description": "The eastern half of the main continent, beyond the equatorial jungle. Home to the greatest hives on the planet and the first line against any invasion.",
+      "shape": {
+        "points": [
+          [
+            -6.26,
+            21.4
+          ],
+          [
+            3.79,
+            25.8
+          ],
+          [
+            14.23,
+            23.6
+          ],
+          [
+            24.43,
+            28
+          ],
+          [
+            34.72,
+            32.4
+          ],
+          [
+            44.92,
+            33.5
+          ],
+          [
+            53.64,
+            29
+          ],
+          [
+            62.99,
+            31
+          ],
+          [
+            72.34,
+            24
+          ],
+          [
+            81.69,
+            28
+          ],
+          [
+            91.04,
+            20
+          ],
+          [
+            98.83,
+            15
+          ],
+          [
+            103.5,
+            4
+          ],
+          [
+            100.38,
+            -6
+          ],
+          [
+            92.59,
+            -12
+          ],
+          [
+            83.25,
+            -8
+          ],
+          [
+            73.9,
+            -16
+          ],
+          [
+            64.55,
+            -12
+          ],
+          [
+            56.76,
+            -15
+          ],
+          [
+            44.92,
+            -13.8
+          ],
+          [
+            33.0,
+            -16
+          ],
+          [
+            22.49,
+            -18
+          ],
+          [
+            14.23,
+            -9.4
+          ],
+          [
+            7.37,
+            -13.8
+          ],
+          [
+            -1.12,
+            -19
+          ],
+          [
+            -4.55,
+            1.6
+          ]
+        ],
+        "rough": 0.62,
+        "label": [
+          [
+            30.28,
+            4
+          ],
+          [
+            73.12,
+            6
+          ]
+        ]
+      },
+      "presence": {
+        "imperium": 70,
+        "orks": 30
+      }
+    },
+    {
+      "id": "c3",
+      "name": "The Deadlands",
+      "terrain": "ice",
+      "description": "The western reach of the southern ice cap. The polluted ice is melted and purified to give the hive cities their drinking water. Whoever holds the plants holds the hives by the throat.",
+      "shape": {
+        "points": [
+          [
+            -150,
+            -57.92
+          ],
+          [
+            -135,
+            -55.22
+          ],
+          [
+            -120,
+            -58.6
+          ],
+          [
+            -105,
+            -55.9
+          ],
+          [
+            -90,
+            -59.28
+          ],
+          [
+            -75,
+            -56.57
+          ],
+          [
+            -62,
+            -57.92
+          ],
+          [
+            -50,
+            -55.22
+          ],
+          [
+            -38,
+            -53.88
+          ],
+          [
+            -26,
+            -55.9
+          ],
+          [
+            -14,
+            -53.22
+          ],
+          [
+            -4,
+            -56.57
+          ],
+          [
+            6,
+            -53.88
+          ],
+          [
+            16,
+            -57.92
+          ],
+          [
+            28,
+            -55.22
+          ],
+          [
+            40,
+            -58.6
+          ],
+          [
+            50,
+            -55.9
+          ],
+          [
+            60,
+            -57.92
+          ],
+          [
+            60,
+            -67.52
+          ],
+          [
+            62,
+            -78.7
+          ],
+          [
+            60,
+            -90
+          ],
+          [
+            -150,
+            -90
+          ],
+          [
+            -150,
+            -78.7
+          ],
+          [
+            -152,
+            -67.52
+          ]
+        ],
+        "rough": 0.62,
+        "label": [
+          [
+            -40,
+            -65.45
+          ],
+          [
+            -110,
+            -66.14
+          ],
+          [
+            20,
+            -66.14
+          ]
+        ]
+      },
+      "presence": {
+        "orks": 50,
+        "imperium": 30,
+        "chaos": 20
+      }
+    },
+    {
+      "id": "c4",
+      "name": "Netheria Peninsula",
+      "terrain": "ice",
+      "description": "The eastern reach of the southern ice cap, with a long frozen peninsula pointing north toward Armageddon Secundus. Wind-scoured, empty, and full of buried secrets.",
+      "shape": {
+        "points": [
+          [
+            60,
+            -57.92
+          ],
+          [
+            72,
+            -55.22
+          ],
+          [
+            84,
+            -57.25
+          ],
+          [
+            96,
+            -53.88
+          ],
+          [
+            104,
+            -49.9
+          ],
+          [
+            110,
+            -45.99
+          ],
+          [
+            116,
+            -48.59
+          ],
+          [
+            120,
+            -53.88
+          ],
+          [
+            132,
+            -56.57
+          ],
+          [
+            146,
+            -54.55
+          ],
+          [
+            160,
+            -57.92
+          ],
+          [
+            174,
+            -55.22
+          ],
+          [
+            188,
+            -58.6
+          ],
+          [
+            200,
+            -55.9
+          ],
+          [
+            -150,
+            -57.92
+          ],
+          [
+            -152,
+            -67.52
+          ],
+          [
+            -150,
+            -78.7
+          ],
+          [
+            -150,
+            -90
+          ],
+          [
+            60,
+            -90
+          ],
+          [
+            62,
+            -78.7
+          ],
+          [
+            60,
+            -67.52
+          ]
+        ],
+        "rough": 0.62,
+        "label": [
+          [
+            112,
+            -60.64
+          ],
+          [
+            170,
+            -65.45
+          ]
+        ]
+      },
+      "presence": {
+        "orks": 60,
+        "imperium": 20,
+        "chaos": 15,
+        "tau": 5
+      }
+    },
+    {
+      "id": "c5",
+      "name": "The Fire Wastes",
+      "terrain": "arid",
+      "description": "The northern polar cap across the Boiling Sea. Strip-mined desert that rings the whole world and feeds the hive manufactoria. Nothing lives here but the mining gangs, and whatever hunts them.",
+      "shape": {
+        "points": [
+          [
+            -180,
+            59.28
+          ],
+          [
+            -160,
+            62.01
+          ],
+          [
+            -140,
+            57.92
+          ],
+          [
+            -120,
+            60.64
+          ],
+          [
+            -100,
+            58.6
+          ],
+          [
+            -80,
+            62.69
+          ],
+          [
+            -60,
+            59.96
+          ],
+          [
+            -48,
+            58.6
+          ],
+          [
+            -33,
+            56.57
+          ],
+          [
+            -15,
+            57.92
+          ],
+          [
+            4,
+            58.6
+          ],
+          [
+            15,
+            55.9
+          ],
+          [
+            24,
+            58.6
+          ],
+          [
+            41,
+            57.25
+          ],
+          [
+            56,
+            59.96
+          ],
+          [
+            75,
+            57.92
+          ],
+          [
+            95,
+            61.32
+          ],
+          [
+            115,
+            58.6
+          ],
+          [
+            135,
+            56.57
+          ],
+          [
+            155,
+            59.96
+          ]
+        ],
+        "rough": 0.62,
+        "label": [
+          [
+            0,
+            68.91
+          ],
+          [
+            90,
+            68.91
+          ],
+          [
+            180,
+            68.91
+          ],
+          [
+            -90,
+            68.91
+          ]
+        ]
+      },
+      "presence": {
+        "chaos": 70,
+        "orks": 20,
+        "necrons": 5,
+        "tyranids": 5
+      }
+    }
+  ],
+  "reports": []
+}
