@@ -3,7 +3,7 @@
     "name": "War for Armageddon",
     "planet": "Armageddon",
     "subtitle": "The hive world burns. Every battle decides who holds it.",
-    "updated": "2026-12-10T12:00:00.000Z"
+    "updated": "2026-12-10T18:13:44.291Z"
   },
   "factions": [
     {
@@ -658,7 +658,7 @@
             -13.8
           ],
           [
-            33.0,
+            33,
             -16
           ],
           [
@@ -930,10 +930,10 @@
         ]
       },
       "presence": {
-        "orks": 60,
+        "orks": 55,
         "imperium": 20,
         "chaos": 15,
-        "tau": 5
+        "tau": 10
       }
     },
     {
@@ -1052,5 +1052,45 @@
       }
     }
   ],
-  "reports": []
+  "reports": [
+    {
+      "id": "rmxhvlioyi4t",
+      "continent": "c4",
+      "sessionDate": "2026-12-03",
+      "fictionalDate": "3.112.020.M42",
+      "title": "The fight for the Iron Nest",
+      "players": [
+        {
+          "name": "Alex",
+          "faction": "orks",
+          "army": "No0ba Raidaz",
+          "result": "loss"
+        },
+        {
+          "name": "Matthew",
+          "faction": "tau",
+          "army": "T'au'va Liberators",
+          "result": "win"
+        }
+      ],
+      "story": "Relying on older Slipstream Drives, a ship of T'au scouts crash landed on the Armageddon planet. Split from the rest of his team and aware of the various factions fighting for the planet, commander Shas Ro'vin took shelter in the remains of an old imperial ore refinery while trying to re-establish contact with the rest of his team.\n\nThe loud crash also attracted a small band of orks under the banner of the No0ba Ledah, looking for loot and scraps. On reaching the site, the orkz saw that there were survivors and rejoiced on the opportunity for a good fight.\n\nBased on his knowledge of the orks and their unreasonable refuse to join the greater good, brave Shah Ro'vin opted to fire first, splitting his team into two fire lines funnelling the orks who were charging through the open field between the refinery buildings.\n\nAfter a brief confrontation, the T'au fireline proved very effective against the small ork band charging them in open field, holding long enough for one of the T'au Broadside Battlesuits to locate the missing team and join the fight.  On facing such cowardly tactics, Ledah decided that it was time for him to return with more Boyz for a proper fight.\n\nFor the time the Iron Nest is now under T'au control.",
+      "changes": {
+        "tau": 5,
+        "orks": -5
+      },
+      "before": {
+        "orks": 60,
+        "imperium": 20,
+        "chaos": 15,
+        "tau": 5
+      },
+      "after": {
+        "orks": 55,
+        "imperium": 20,
+        "chaos": 15,
+        "tau": 10
+      },
+      "created": "2026-12-10T18:13:44.290Z"
+    }
+  ]
 }
